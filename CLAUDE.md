@@ -5,6 +5,7 @@ The rules for this repository live in AGENTS.md, shared with every other agent:
 @AGENTS.md
 
 ## Read before any task
+
 Every chat and session reads these before it edits a file or asks the repo owner; the
 orchestrator's hook refuses those until they are open. A rule that answers a question decides it:
 apply it and name it.
